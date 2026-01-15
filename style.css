@@ -1,0 +1,17 @@
+
+    .btn{
+    width: 250px;
+    height: 150px;
+    object-fit: contain;   /* image distort nahi hogi */
+    cursor: pointer;
+    margin: 10px auto;
+    display:inline-block;
+}
+body{
+    background:white;
+}
+h1{
+    font-size:80px;
+    color:black;
+}
+
